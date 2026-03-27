@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pg8000
+python-jose[cryptography]==3.3.0
+passlib==1.7.4
+pydantic[email]
+pydantic-settings
+python-multipart
